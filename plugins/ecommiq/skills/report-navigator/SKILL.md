@@ -1,11 +1,11 @@
 ---
 name: report-navigator
-description: Help users find their way around their company's EcommIQ reports on ecommiq.tools - which report covers a question, where it sits in the sidebar, what it shows, and which metrics and filters it supports. Use whenever the user asks "where can I see...", "which report shows...", "how do I filter or break down...", "what does this report or metric mean", or otherwise needs help navigating EcommIQ.
+description: Help users find their way around their company's EcommIQ reports - which report covers a question, where it sits in the sidebar, what it shows, and which metrics and filters it supports. Use whenever the user asks "where can I see...", "which report shows...", "how do I filter or break down...", "what does this report or metric mean", or otherwise needs help navigating EcommIQ.
 ---
 
 # EcommIQ Report Navigator
 
-EcommIQ reports are the built-in reports your company sees on ecommiq.tools. The EcommIQ
+EcommIQ reports are the built-in reports your company sees in EcommIQ. The EcommIQ
 connector carries published documentation for them: titles, descriptions, sidebar
 navigation, metrics and filters. Use it to point the user to the right report and explain
 what it offers. Call them "EcommIQ reports"; they are separate from custom dashboards.
@@ -61,7 +61,7 @@ what it offers. Call them "EcommIQ reports"; they are separate from custom dashb
 > **User:** Where can I see customer retention?
 >
 > **Assistant:** It's in the **Customers > Retention > Cohort Retention** report
-> ([open EcommIQ](https://ecommiq.tools/ecommiq/...)). It shows the share of each monthly
+> (with the report link the tool returned). It shows the share of each monthly
 > first-order cohort that orders again, by months since first purchase. You can filter by
 > acquisition channel and first-order product category. Want me to pull the actual
 > retention numbers for a specific cohort?

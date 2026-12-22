@@ -116,8 +116,15 @@ To get updates later:
   queries in the background.
 - Report a problem with EcommIQ to the EcommIQ team.
 
-The plugin is read-only for your business data: it cannot change or delete it. Issue reports you
-ask the assistant to file are sent to the EcommIQ team.
+The plugin is read-only for your business data: it cannot change or delete it. What it can change:
+
+- **Issue reports.** Reports you ask the assistant to file are sent to the EcommIQ team.
+- **Custom dashboards.** Client accounts can publish a dashboard for their own company, and change,
+  replace, hide or archive one they own. Everyone with access to the company can see it as soon as it
+  is published, unless it is published as inactive. View-only accounts cannot publish. Digital Fuel
+  Capital staff can publish for any company and can limit who sees a dashboard; admins can change any.
+- **Feature release log** (EcommIQ admins only). Admins can add and edit entries; the connector
+  cannot delete them.
 
 ## Package layout
 

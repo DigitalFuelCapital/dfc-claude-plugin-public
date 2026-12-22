@@ -1,7 +1,6 @@
 {
-  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "ecommiq",
-  "version": "1.3.1",
+  "version": "1.4.0",
   "description": "EcommIQ data connector by Digital Fuel Capital - find your way around your EcommIQ reports and ask questions about your company's ecommerce data",
   "author": {
     "name": "Digital Fuel Capital"
@@ -14,7 +13,7 @@
       "interface": {
         "displayName": "EcommIQ",
         "shortDescription": "Ecommerce data and reports",
-        "longDescription": "Find EcommIQ reports and analyze your company's ecommerce data. Business data access is read-only; issue reports can be sent to the EcommIQ team with your approval.",
+        "longDescription": "Find EcommIQ reports and analyze your company's ecommerce data. Business data access is read-only. With your approval it can send issue reports to the EcommIQ team, and publish and manage your own custom dashboards for your company.",
         "developerName": "Digital Fuel Capital",
         "category": "Productivity",
         "capabilities": [
