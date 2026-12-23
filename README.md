@@ -65,32 +65,58 @@ and authentication; their compatibility is not established by the plugin package
 
 ## Install in claude.ai or Claude Desktop
 
-Each person adds the DFC marketplace to their own account. Right now this is the only way to
-install the plugin in claude.ai and Claude Desktop.
+EcommIQ is listed in Anthropic's directory.
 
-1. Open **Customize → Plugins**, choose **Add → Add marketplace**, and enter the GitHub
-   URL:
+1. Open [**Plugins**](https://claude.ai/customize/plugins) (**Customize → Plugins** if your sidebar
+   shows **Customize**), select **EcommIQ**, then select **Add**.
+2. Open EcommIQ from your plugins and connect `ecommiq` under **Connectors**. A browser window opens
+   at ecommiq.tools: sign in if prompted, then click **Approve**.
+3. Start a new chat and ask a question, for example "What was revenue by month this year?"
+
+Updates arrive automatically. The plugin also becomes available in Claude Code when you sign in there
+with the same account.
+
+On a Team or Enterprise plan, an Owner controls which plugins and connectors you can use. If EcommIQ
+is not listed, or you cannot connect `ecommiq`, ask an Owner to follow
+[the organization steps](#install-for-your-whole-claude-organization-team-and-enterprise).
+
+### Install from the DFC marketplace instead
+
+Use this only if you cannot install from the directory.
+
+1. Open **Plugins**, choose **Add → Add marketplace**, and enter the GitHub URL:
    ```
    https://github.com/DigitalFuelCapital/dfc-claude-plugin-public
    ```
-2. Open **Discover**, select **EcommIQ** and click **Install**.
-3. Open **Customize → Plugins → EcommIQ → Connectors** and connect `ecommiq`. A browser window opens
-   at ecommiq.tools: sign in if prompted, then click **Approve**.
-4. Start a new chat and ask a question, for example "What was revenue by month this year?"
+2. Select **EcommIQ** from that marketplace, add it, and connect `ecommiq` as described above.
 
 To get updates, use **Check for updates** on the marketplace or turn on **Sync automatically**.
-Plugins added here also appear in the Claude Desktop Code tab and in Claude Code.
+
+Install from the directory or the marketplace, not both, to avoid duplicate tools. To switch to the
+directory version, first remove the marketplace under **Add → Manage marketplaces**. This also
+uninstalls every plugin you added from it.
 
 ## Install for your whole Claude organization (Team and Enterprise)
 
-**In progress.** Organization-wide install is not available yet. **Organization settings → Plugins &
-skills** can only sync private or internal GitHub repositories, and this marketplace is public. Until
-this is supported, each member should install the plugin from their own account as described above.
+An Owner makes the plugin and its connector available, then each member connects their own account.
+
+1. Open **Organization settings → Plugins & skills → Inventory** and find **EcommIQ**. If plugins from
+   Anthropic's directory are not listed, choose **Add → Add marketplace → Browse Anthropic sources**
+   and add the directory.
+2. Open the menu on the EcommIQ row and set **Default access** to **Available to install**,
+   **Installed by default** or **Required**.
+3. Open **Organization settings → Connectors** and add the **EcommIQ** connector. Making the plugin
+   available does not add its connector.
+4. Each member connects `ecommiq` from the plugin's page and signs in with their own EcommIQ account.
+   They see only the companies that account can access.
+
+Some accounts show **Library → Plugins** instead of **Plugins & skills**. See Anthropic's guide to
+[managing plugins for an organization](https://claude.com/docs/plugins/admin).
 
 ## Install in Claude Code
 
-If you added the marketplace in claude.ai or Claude Desktop, the plugin already syncs to Claude Code.
-To install it in Claude Code only:
+If you added the plugin in claude.ai or Claude Desktop, it syncs to Claude Code the next time you
+start a session signed in to the same account. To install it in Claude Code only:
 
 ```
 /plugin marketplace add DigitalFuelCapital/dfc-claude-plugin-public
